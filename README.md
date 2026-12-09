@@ -1,4 +1,4 @@
-<img width="986" height="235" alt="image" src="https://github.com/user-attachments/assets/13358ae1-801e-47c7-a193-dd1786205aa0" /># Gate-Level Netlist to Schematic Converter
+# Gate-Level Netlist to Schematic Converter
 
 ## 📌 Project Overview
 
