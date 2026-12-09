@@ -1,4 +1,4 @@
-# Gate-Level Netlist to Schematic Converter
+<img width="986" height="235" alt="image" src="https://github.com/user-attachments/assets/13358ae1-801e-47c7-a193-dd1786205aa0" /># Gate-Level Netlist to Schematic Converter
 
 ## 📌 Project Overview
 
@@ -86,6 +86,9 @@ The generated schematic-style connectivity diagram is saved as:
 ```text
 output/connectivity.png
 ```
+for example ,fulladder output:
+<img width="632" height="210" alt="image" src="https://github.com/user-attachments/assets/669d0fea-85d5-4d30-8cd0-be3693ac5142" />
+
 
 ## 🎓 Learning Outcomes
 
